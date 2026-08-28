@@ -2,10 +2,10 @@
 // Conexão com o banco de dados via PDO (prepared statements nativos).
 // Mesmas credenciais/host/banco usados anteriormente com mysqli.
 
-$host   = "";
-$usuario = "";
-$senha   = "";
-$banco   = "";
+$host   = "SEU_HOST";
+$usuario = "cl204211";
+$senha   = "***SENHA_REMOVIDA***";
+$banco   = "cl204211";
 
 try {
     $pdo = new PDO(
