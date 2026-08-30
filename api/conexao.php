@@ -4,7 +4,7 @@
 
 $host   = "SEU_HOST";
 $usuario = "cl204211";
-$senha   = "";
+$senha   = "***SENHA_REMOVIDA***";
 $banco   = "cl204211";
 
 try {
