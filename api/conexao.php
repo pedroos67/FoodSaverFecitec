@@ -1,6 +1,5 @@
 <?php
-// Conexão com o banco de dados via PDO (prepared statements nativos).
-// Mesmas credenciais/host/banco usados anteriormente com mysqli.
+// Conexão com o banco (PDO)
 
 $host   = "SEU_HOST";
 $usuario = "cl204211";
