@@ -1,5 +1,5 @@
 <?php
-// Conexão com o banco (PDO)
+//conexão com o banco (PDO)
 
 $host   = "SEU_HOST";
 $usuario = "cl204211";
@@ -12,9 +12,9 @@ try {
         $usuario,
         $senha,
         [
-            PDO::ATTR_ERRMODE            => PDO::ERRMODE_EXCEPTION,
+            PDO::ATTR_ERRMODE=> PDO::ERRMODE_EXCEPTION,
             PDO::ATTR_DEFAULT_FETCH_MODE => PDO::FETCH_ASSOC,
-            PDO::ATTR_EMULATE_PREPARES   => false,
+            PDO::ATTR_EMULATE_PREPARES => false,
         ]
     );
 } catch (PDOException $e) {
