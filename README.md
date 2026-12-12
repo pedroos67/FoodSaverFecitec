@@ -27,8 +27,12 @@ Os dois arquivos de configuração estão no `.gitignore` e não devem ser envia
 
 ## Equipe
 
-- **Pedro Sperandeo Coura** — gerência do projeto, requisitos, aplicativo mobile em Flutter e documentação
-- [nome] ([@ney-pixel](https://github.com/ney-pixel)) — [função]
-- [nome] ([@gabrielsiqueira19](https://github.com/gabrielsiqueira19)) — [função]
+| Integrante | Funções |
+| --- | --- |
+| **Pedro Sperandeo Coura** | Gerente de projeto, analista de requisitos, Scrum Master, analista de qualidade e desenvolvedor do aplicativo mobile (Flutter); documentação técnica |
+| **Heitor Seiji Aoki** ([@ney-pixel](https://github.com/ney-pixel)) | Desenvolvedor back-end, administrador de banco de dados e arquiteto de sistemas |
+| **Gabriel Siqueira Alberto** ([@gabrielsiqueira19](https://github.com/gabrielsiqueira19)) | Desenvolvedor front-end e designer de experiência de uso |
+
+Orientação: Profa. Priscila Keli Lima Pinto Frizzarin (COTIL/Unicamp).
 
 Repositório original da equipe: github.com/ney-pixel/FoodSaverFecitec
