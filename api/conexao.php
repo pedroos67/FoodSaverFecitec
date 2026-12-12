@@ -1,10 +1,19 @@
 <?php
 //conexão com o banco (PDO)
+//os dados de acesso ficam em conexao_config.php, que NÃO vai para o GitHub (.gitignore).
+//para rodar: copie conexao_config.example.php para conexao_config.php e preencha.
 
-$host   = "SEU_HOST";
-$usuario = "cl204211";
-$senha   = "***SENHA_REMOVIDA***";
-$banco   = "cl204211";
+$configArquivo = __DIR__ . '/conexao_config.php';
+if (!file_exists($configArquivo)) {
+    http_response_code(500);
+    header('Content-Type: application/json; charset=utf-8');
+    echo json_encode([
+        'sucesso'  => false,
+        'mensagem' => 'Configuração do banco ausente (api/conexao_config.php).',
+    ]);
+    exit;
+}
+require $configArquivo;
 
 try {
     $pdo = new PDO(
